@@ -9,7 +9,7 @@
  * A unique feature of this ABT library is the ability to express different sorts.
  * Specifically, you can define operators which take arguments of different sorts so
  * that it's not necessary to lump types + expressions + whatever else into the same
- * collection of objects with anything distinguishing them.
+ * collection of objects without anything distinguishing them.
  *)
 signature ABT_SORT =
 sig
